@@ -1,0 +1,47 @@
+server_name: "swansisland" # 服务器名称
+port: 6969
+mission: "empty.swansisland"
+client_mods:
+  [
+    #基本模组
+    "@CF",
+    "@BuilderItems",
+    "@AimSounds",
+    "@Autorun Upgraded",
+    "@Code Lock",
+    "@CoffeeDisableGardenplot",
+    "@Dabs Framework",
+    "@DZR Rags by hands",
+    "@Ear-Plugs",
+    "@Inventory Move Sounds",
+    "@Name Restrictor",
+    "@PerspectiveDeploy",
+    "@Realistic Walking Sounds",
+    "@TerjePartyModTest",
+    "@TF SortZ - Fixed Edition",
+    "@Vehicle3PP",
+    "@VPPAdminTools",
+    "@WindstridesClothingPack",
+    #环境模组
+    "@Early Winter or late Fall in Chernarus",
+    "@Early Winter or Late Fall Livonia",
+    "@Snowy Trees for Early Winter Late Fall",
+    "@SkyZ - Skybox Overhaul",
+    #功能模组
+    "@BoomLay's Things",
+    "@Boomlays Things Inventory Fix 1.27",
+    "@Basic Map",
+    "@WindstridesClothingPack",
+    "@Zens Core Mod",
+    "@Zens Sleeping Mod",
+    "@RaG_Core",
+    "@RaG_BaseBuilding",
+    "@Namalsk Survival",
+    "@MMG - Mightys Military Gear",
+    #Map地图
+    "@MapLink Hive",
+    "@Hashima Islands",
+    "@Hashima Islands Assets",
+    "@SwansIsland",
+  ]
+server_mods: [ "@PVE SYSTEM" ]

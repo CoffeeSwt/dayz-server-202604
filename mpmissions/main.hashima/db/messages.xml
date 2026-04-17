@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<messages>
+    <!--
+    ╔═════════════════╗
+    ║ Server Messages ║
+    ╚═════════════════╝
+-->
+    <!-- <message>
+        <delay>1</delay>
+        <onconnect>1</onconnect>
+        <text>Welcome to #name.</text>
+    </message>
+    <message>
+        <deadline>600</deadline>
+        <shutdown>1</shutdown>
+        <text>Hello, #name will shutdown in #tmin minutes.</text>
+    </message>
+    <message>
+        <delay>10</delay>
+        <repeat>80</repeat>
+        <onconnect>1</onconnect>
+        <text>Join the Discord at https://hashima.gg</text>
+    </message> -->
+    <message>
+        <deadline>240</deadline>
+        <shutdown>1</shutdown>
+        <text>服务器将在 #tmin 分钟后关闭重启，请提前下线避免物资丢失</text>
+    </message>
+    <message>
+        <delay>2</delay>
+        <onconnect>1</onconnect>
+        <text>此服务器为高物资PVP服务器，禁止建家，严禁开挂，请自行寻找传送点返回PVE服务器，遇到问题请在群里联系管理员</text>
+    </message>
+</messages>

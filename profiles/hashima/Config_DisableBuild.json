@@ -1,0 +1,15 @@
+{
+  "Script_Is_Active": "true",
+  "Activate_ChatMessage_For_Blocked_Actions": "true",
+  "Activate_ChatMessage_For_Allowed_Actions": "true",
+  "Chat_Message_Block_Build": "You can't build in this zone, this zone is Secured!",
+  "Chat_Message_Access_Build": "You can build in this zone, this zone is Secured for other players!",
+  "ZonesMassive": [
+    {
+      "secured_point": [2560.0, 1.0, 2580.65],
+      "distance_secure": 99999,
+      "Steam64IDS_With_ACCESS": ["765....1", "765....2", "765....3"],
+      "Allowed_for_Building": ["Classname1", "Classname2", "Classname3"]
+    }
+  ]
+}

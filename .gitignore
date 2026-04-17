@@ -1,0 +1,11 @@
+/logs
+*.log
+*.RPT
+*.ADM
+*.mdmp
+**/Logging
+**/BattlEye
+**/DataCache
+**/Users
+**/TerjePartyMod/Parties
+**/storage_1

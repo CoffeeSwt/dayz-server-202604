@@ -1,0 +1,9 @@
+{
+    "ConfigVersion": "1",
+    "ServerURL": "https://127.0.0.1/",
+    "ServerID": "Hashima",
+    "ServerAuth": "WUPw0ZuHAVUdUyn2VjOJC19XFWvaj8~P5m2Jf0d33qNjJagd",
+    "QnAEnabled": 0,
+    "EnableBuiltinLogging": 0,
+    "PromptDiscordOnConnect": 0
+}

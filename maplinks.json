@@ -1,0 +1,859 @@
+{
+  "_id": {
+    "$oid": "69e29a9000829bf504f5f043"
+  },
+  "Mod": "MapLink",
+  "Data": {
+    "m_DataReceived": 1,
+    "ConfigVersion": "1",
+    "AllowRespawnAnyServer": 0,
+    "TravelCooldownSeconds": 0,
+    "Servers": [
+      {
+        "Name": "SwansIsland",
+        "Map": "Swans Island",
+        "IP": "127.0.0.1",
+        "Port": 6969,
+        "QueryPort": 27016,
+        "Password": "",
+        "RespawnServer": ""
+      },
+      {
+        "Name": "Hashima",
+        "Map": "Hashima Islands",
+        "IP": "127.0.0.1",
+        "Port": 6970,
+        "QueryPort": 27017,
+        "Password": "",
+        "RespawnServer": "SwansIsland"
+      }
+    ],
+    "ArrivalPoints": [
+      {
+        "Name": "PVE Area 1",
+        "SpawnPoints": [
+          {
+            "ServerName": "SwansIsland",
+            "DisplayName": "PVE Area 1",
+            "ProtectionTime": 30,
+            "Positions": [
+              {
+                "X": 1763.629272,
+                "Y": 1.0,
+                "Z": 1117.039795,
+                "D": 0,
+                "Radius": -1,
+                "Chance": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "Name": "PVE Area 2",
+        "SpawnPoints": [
+          {
+            "ServerName": "SwansIsland",
+            "DisplayName": "PVE Area 2",
+            "ProtectionTime": 30,
+            "Positions": [
+              {
+                "X": 1613.251343,
+                "Y": 1.0,
+                "Z": 393.367371,
+                "D": 0,
+                "Radius": -1,
+                "Chance": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "Name": "PVE Area 3",
+        "SpawnPoints": [
+          {
+            "ServerName": "SwansIsland",
+            "DisplayName": "PVE Area 3",
+            "ProtectionTime": 30,
+            "Positions": [
+              {
+                "X": 546.858765,
+                "Y": 1.0,
+                "Z": 605.957336,
+                "D": 0,
+                "Radius": -1,
+                "Chance": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "Name": "PVE Area 4",
+        "SpawnPoints": [
+          {
+            "ServerName": "SwansIsland",
+            "DisplayName": "PVE Area 4",
+            "ProtectionTime": 30,
+            "Positions": [
+              {
+                "X": 341.613098,
+                "Y": 1.0,
+                "Z": 1303.648438,
+                "D": 0,
+                "Radius": -1,
+                "Chance": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "Name": "PVE Area 5",
+        "SpawnPoints": [
+          {
+            "ServerName": "SwansIsland",
+            "DisplayName": "PVE Area 5",
+            "ProtectionTime": 30,
+            "Positions": [
+              {
+                "X": 1174.596436,
+                "Y": 1.0,
+                "Z": 1667.743408,
+                "D": 0,
+                "Radius": -1,
+                "Chance": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "Name": "PVP Area 1",
+        "SpawnPoints": [
+          {
+            "ServerName": "Hashima",
+            "DisplayName": "PVP Area 1",
+            "ProtectionTime": 30,
+            "Positions": [
+              {
+                "X": 1103.483643,
+                "Y": 1.0,
+                "Z": 781.799011,
+                "D": 0,
+                "Radius": -1,
+                "Chance": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "Name": "PVP Area 2",
+        "SpawnPoints": [
+          {
+            "ServerName": "Hashima",
+            "DisplayName": "PVP Area 2",
+            "ProtectionTime": 30,
+            "Positions": [
+              {
+                "X": 3043.866211,
+                "Y": 1.0,
+                "Z": 3786.01123,
+                "D": 0,
+                "Radius": -1,
+                "Chance": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "Name": "PVP Area 3",
+        "SpawnPoints": [
+          {
+            "ServerName": "Hashima",
+            "DisplayName": "PVP Area 3",
+            "ProtectionTime": 30,
+            "Positions": [
+              {
+                "X": 1906.873413,
+                "Y": 1.0,
+                "Z": 1257.818481,
+                "D": 0,
+                "Radius": -1,
+                "Chance": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "Name": "PVP Area 4",
+        "SpawnPoints": [
+          {
+            "ServerName": "Hashima",
+            "DisplayName": "PVP Area 4",
+            "ProtectionTime": 30,
+            "Positions": [
+              {
+                "X": 544.567017,
+                "Y": 1.0,
+                "Z": 1162.603638,
+                "D": 0,
+                "Radius": -1,
+                "Chance": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "Name": "PVP Area 5",
+        "SpawnPoints": [
+          {
+            "ServerName": "Hashima",
+            "DisplayName": "PVP Area 5",
+            "ProtectionTime": 30,
+            "Positions": [
+              {
+                "X": 3521.02124,
+                "Y": 1.0,
+                "Z": 4490.692871,
+                "D": 0,
+                "Radius": -1,
+                "Chance": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "Name": "PVP Area 6",
+        "SpawnPoints": [
+          {
+            "ServerName": "Hashima",
+            "DisplayName": "PVP Area 6",
+            "ProtectionTime": 30,
+            "Positions": [
+              {
+                "X": 4106.324219,
+                "Y": 1.0,
+                "Z": 3675.279541,
+                "D": 0,
+                "Radius": -1,
+                "Chance": 1
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "DepaturePoints": [
+      {
+        "DisplayName": "PVE Area 1",
+        "ServerName": "SwansIsland",
+        "SafeZoneRadius": 30,
+        "SafeZoneCoolDown": 30,
+        "TerminalType": "Land_Boat_Small9_DE",
+        "Position": [1763.629272, -0.020312, 1117.039795],
+        "ArrivalPoints": [
+          {
+            "ArrivalPointName": "PVP Area 1",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVP Area 2",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVP Area 3",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVP Area 4",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVP Area 5",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVP Area 6",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          }
+        ]
+      },
+      {
+        "DisplayName": "PVE Area 2",
+        "ServerName": "SwansIsland",
+        "SafeZoneRadius": 30,
+        "SafeZoneCoolDown": 30,
+        "TerminalType": "Land_Boat_Small9_DE",
+        "Position": [1613.251343, 0.106274, 393.367371],
+        "ArrivalPoints": [
+          {
+            "ArrivalPointName": "PVP Area 1",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVP Area 2",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVP Area 3",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVP Area 4",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVP Area 5",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVP Area 6",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          }
+        ]
+      },
+      {
+        "DisplayName": "PVE Area 3",
+        "ServerName": "SwansIsland",
+        "SafeZoneRadius": 30,
+        "SafeZoneCoolDown": 30,
+        "TerminalType": "Land_Boat_Small9_DE",
+        "Position": [546.858765, -0.000111, 605.957336],
+        "ArrivalPoints": [
+          {
+            "ArrivalPointName": "PVP Area 1",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVP Area 2",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVP Area 3",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVP Area 4",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVP Area 5",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVP Area 6",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          }
+        ]
+      },
+      {
+        "DisplayName": "PVE Area 4",
+        "ServerName": "SwansIsland",
+        "SafeZoneRadius": 30,
+        "SafeZoneCoolDown": 30,
+        "TerminalType": "Land_Boat_Small9_DE",
+        "Position": [341.613098, 0.17293, 1303.648438],
+        "ArrivalPoints": [
+          {
+            "ArrivalPointName": "PVP Area 1",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVP Area 2",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVP Area 3",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVP Area 4",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVP Area 5",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVP Area 6",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          }
+        ]
+      },
+      {
+        "DisplayName": "PVE Area 5",
+        "ServerName": "SwansIsland",
+        "SafeZoneRadius": 30,
+        "SafeZoneCoolDown": 30,
+        "TerminalType": "Land_Boat_Small9_DE",
+        "Position": [1174.596436, 0.113125, 1667.743408],
+        "ArrivalPoints": [
+          {
+            "ArrivalPointName": "PVP Area 1",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVP Area 2",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVP Area 3",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVP Area 4",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVP Area 5",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVP Area 6",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          }
+        ]
+      },
+      {
+        "DisplayName": "PVP Area 1",
+        "ServerName": "Hashima",
+        "SafeZoneRadius": 30,
+        "SafeZoneCoolDown": 30,
+        "TerminalType": "Land_Boat_Small9_DE",
+        "Position": [1103.483643, 0.28871, 781.799011],
+        "ArrivalPoints": [
+          {
+            "ArrivalPointName": "PVE Area 1",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVE Area 2",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVE Area 3",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVE Area 4",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVE Area 5",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          }
+        ]
+      },
+      {
+        "DisplayName": "PVP Area 2",
+        "ServerName": "Hashima",
+        "SafeZoneRadius": 30,
+        "SafeZoneCoolDown": 30,
+        "TerminalType": "Land_Boat_Small9_DE",
+        "Position": [3043.866211, 0.272784, 3786.01123],
+        "ArrivalPoints": [
+          {
+            "ArrivalPointName": "PVE Area 1",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVE Area 2",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVE Area 3",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVE Area 4",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVE Area 5",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          }
+        ]
+      },
+      {
+        "DisplayName": "PVP Area 3",
+        "ServerName": "Hashima",
+        "SafeZoneRadius": 30,
+        "SafeZoneCoolDown": 30,
+        "TerminalType": "Land_Boat_Small9_DE",
+        "Position": [1906.873413, 0.9771, 1257.818481],
+        "ArrivalPoints": [
+          {
+            "ArrivalPointName": "PVE Area 1",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVE Area 2",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVE Area 3",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVE Area 4",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVE Area 5",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          }
+        ]
+      },
+      {
+        "DisplayName": "PVP Area 4",
+        "ServerName": "Hashima",
+        "SafeZoneRadius": 30,
+        "SafeZoneCoolDown": 30,
+        "TerminalType": "Land_Boat_Small9_DE",
+        "Position": [544.567017, 0.993809, 1162.603638],
+        "ArrivalPoints": [
+          {
+            "ArrivalPointName": "PVE Area 1",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVE Area 2",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVE Area 3",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVE Area 4",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVE Area 5",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          }
+        ]
+      },
+      {
+        "DisplayName": "PVP Area 5",
+        "ServerName": "Hashima",
+        "SafeZoneRadius": 30,
+        "SafeZoneCoolDown": 30,
+        "TerminalType": "Land_Boat_Small9_DE",
+        "Position": [3521.02124, 0.64673, 4490.692871],
+        "ArrivalPoints": [
+          {
+            "ArrivalPointName": "PVE Area 1",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVE Area 2",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVE Area 3",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVE Area 4",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVE Area 5",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          }
+        ]
+      },
+      {
+        "DisplayName": "PVP Area 6",
+        "ServerName": "Hashima",
+        "SafeZoneRadius": 30,
+        "SafeZoneCoolDown": 30,
+        "TerminalType": "Land_Boat_Small9_DE",
+        "Position": [4106.324219, 0.594513, 3675.279541],
+        "ArrivalPoints": [
+          {
+            "ArrivalPointName": "PVE Area 1",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVE Area 2",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVE Area 3",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVE Area 4",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          },
+          {
+            "ArrivalPointName": "PVE Area 5",
+            "Icon": "boat",
+            "TransitionWaitTime": 3,
+            "Cost": 0,
+            "AcceptedCurrencyId": 0
+          }
+        ]
+      }
+    ],
+    "Currencies": [
+      {
+        "ID": 0,
+        "Name": "Rubles",
+        "Icon": "dollar",
+        "CanUseRuinedBills": 1,
+        "MoneyValues": [
+          {
+            "Item": "MoneyRuble100",
+            "Value": 100
+          },
+          {
+            "Item": "MoneyRuble50",
+            "Value": 50
+          },
+          {
+            "Item": "MoneyRuble25",
+            "Value": 25
+          },
+          {
+            "Item": "MoneyRuble10",
+            "Value": 10
+          },
+          {
+            "Item": "MoneyRuble5",
+            "Value": 5
+          },
+          {
+            "Item": "MoneyRuble1",
+            "Value": 1
+          }
+        ]
+      },
+      {
+        "ID": 1,
+        "Name": "Tickets",
+        "Icon": "ticket",
+        "CanUseRuinedBills": 0,
+        "MoneyValues": [
+          {
+            "Item": "Chernarus_Ticket",
+            "Value": 1
+          },
+          {
+            "Item": "Livonia_Ticket",
+            "Value": 1
+          },
+          {
+            "Item": "Namalsk_Ticket",
+            "Value": 1
+          },
+          {
+            "Item": "Chiemsee_Ticket",
+            "Value": 1
+          },
+          {
+            "Item": "DeerIsle_Ticket",
+            "Value": 1
+          },
+          {
+            "Item": "Essker_Ticket",
+            "Value": 1
+          },
+          {
+            "Item": "Utes_Ticket",
+            "Value": 1
+          }
+        ]
+      }
+    ],
+    "Admins": ["SteamID"],
+    "LogLevel_File": 3,
+    "LogLevel_API": 2
+  }
+}

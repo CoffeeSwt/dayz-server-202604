@@ -1,0 +1,7 @@
+{
+    "Enabled": 1,
+    "EnableSort": 1,
+    "EnableStack": 1,
+    "SortCooldownSeconds": 2.0,
+    "Blacklist": []
+}
