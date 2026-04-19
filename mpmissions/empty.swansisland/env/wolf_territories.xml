@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<territory-type>
+    <territory color="1795162112">
+        <zone name="HuntingGround" smin="1" smax="1" dmin="1" dmax="2" x="862.4" z="666.4" r="100"/>
+        <zone name="HuntingGround" smin="1" smax="1" dmin="1" dmax="2" x="1499.2" z="1170.4" r="100"/>
+        <zone name="HuntingGround" smin="1" smax="1" dmin="1" dmax="2" x="1124" z="1042.4" r="100"/>
+    </territory>
+</territory-type>

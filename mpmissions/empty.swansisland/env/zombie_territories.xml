@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<territory-type>
+    <territory color="2046798336">
+        <zone name="InfectedIndustrial" smin="0" smax="0" dmin="5" dmax="10" x="431.2" z="1022.4" r="50"/>
+        <zone name="InfectedIndustrial" smin="0" smax="0" dmin="5" dmax="10" x="468.8" z="960" r="50"/>
+        <zone name="InfectedIndustrial" smin="0" smax="0" dmin="5" dmax="10" x="842.4" z="1148" r="50"/>
+        <zone name="InfectedIndustrial" smin="0" smax="0" dmin="5" dmax="10" x="1036.8" z="1044" r="50"/>
+        <zone name="InfectedIndustrial" smin="0" smax="0" dmin="5" dmax="10" x="756" z="1063.2" r="50"/>
+        <zone name="InfectedIndustrial" smin="0" smax="0" dmin="5" dmax="10" x="1441.6" z="775.2" r="50"/>
+        <zone name="InfectedIndustrial" smin="0" smax="0" dmin="5" dmax="10" x="1499.2" z="1042.4" r="50"/>
+        <zone name="InfectedIndustrial" smin="0" smax="0" dmin="5" dmax="10" x="1127.2" z="1141.6" r="50"/>
+    </territory>
+    <territory color="2248212479">
+        <zone name="InfectedCity" smin="0" smax="0" dmin="5" dmax="10" x="1252" z="1387.2" r="50"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="5" dmax="10" x="1413.6" z="1392.8" r="50"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="5" dmax="10" x="1320.8" z="1302.4" r="50"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="5" dmax="10" x="1105.6" z="1197.6" r="50"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="5" dmax="10" x="1154.4" z="1352.8" r="50"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="5" dmax="10" x="1142.4" z="804" r="50"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="5" dmax="10" x="1220" z="865.6" r="50"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="5" dmax="10" x="726.4" z="886.4" r="50"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="5" dmax="10" x="612" z="818.4" r="50"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="5" dmax="10" x="613.6" z="720.8" r="50"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="5" dmax="10" x="742.4" z="753.6" r="50"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="5" dmax="10" x="685.6" z="663.2" r="50"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="5" dmax="10" x="1001.6" z="715.2" r="50"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="5" dmax="10" x="1027.2" z="684.8" r="50"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="5" dmax="10" x="954.4" z="548" r="50"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="5" dmax="10" x="1065.6" z="547.2" r="50"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="5" dmax="10" x="1328.8" z="578.4" r="50"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="5" dmax="10" x="1453.6" z="627.2" r="50"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="5" dmax="10" x="1696.8" z="1283.2" r="50"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="5" dmax="10" x="1041.6" z="1308" r="50"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="5" dmax="10" x="913.6" z="839.2" r="50"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="5" dmax="10" x="1189.6" z="624" r="50"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="5" dmax="10" x="700.8" z="564" r="50"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="5" dmax="10" x="1702.4" z="436.8" r="50"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="5" dmax="10" x="476.8" z="1167.2" r="50"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="5" dmax="10" x="661.6" z="1216" r="50"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="5" dmax="10" x="1303.2" z="1494.4" r="50"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="5" dmax="10" x="1471.2" z="1512.8" r="50"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="5" dmax="10" x="1611.2" z="1648.8" r="50"/>
+    </territory>
+    <territory color="2550136832">
+        <zone name="InfectedArmy" smin="0" smax="0" dmin="5" dmax="10" x="1441.65" z="1044.45" r="50"/>
+        <zone name="InfectedArmy" smin="0" smax="0" dmin="5" dmax="10" x="1393.45" z="1186.11" r="50"/>
+        <zone name="InfectedArmy" smin="0" smax="0" dmin="5" dmax="10" x="1516.15" z="1299.35" r="50"/>
+        <zone name="InfectedArmy" smin="0" smax="0" dmin="5" dmax="10" x="1641.02" z="1382.91" r="50"/>
+        <zone name="InfectedArmy" smin="0" smax="0" dmin="5" dmax="10" x="1505.6" z="904.8" r="50"/>
+        <zone name="InfectedArmy" smin="0" smax="0" dmin="5" dmax="10" x="1592.8" z="1201.6" r="50"/>
+        <zone name="InfectedArmy" smin="0" smax="0" dmin="5" dmax="10" x="796" z="1175.2" r="50"/>
+        <zone name="InfectedArmy" smin="0" smax="0" dmin="5" dmax="10" x="912" z="1208" r="50"/>
+        <zone name="InfectedArmy" smin="0" smax="0" dmin="5" dmax="10" x="1780" z="1564" r="50"/>
+        <zone name="InfectedArmy" smin="0" smax="0" dmin="5" dmax="10" x="1573.6" z="1109.6" r="50"/>
+        <zone name="InfectedArmy" smin="0" smax="0" dmin="5" dmax="10" x="1577.6" z="1328" r="50"/>
+    </territory>
+</territory-type>

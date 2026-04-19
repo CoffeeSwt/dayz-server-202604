@@ -1,0 +1,2 @@
+<value user="Tier\d+" />$
+<tag name="[A-Za-z]+" />
